@@ -3,7 +3,7 @@
 # Step 2: Build Streamlit Frontend
 
 from pathlib import Path
-
+# type: ignore
 import joblib
 import pandas as pd
 import streamlit as st
